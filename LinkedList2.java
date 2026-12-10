@@ -9,8 +9,8 @@ public class LinkedList2 {
         node(int data){
             this.data=data;
             this.next=null;
-        }
     }
+        }
 //linked list Cycle /loop
 public static boolean isCycle(){
     node slow=head;
@@ -45,8 +45,8 @@ public static void removeCycle(){
     node prev=null;//last node
     while(slow!=fast){
         slow=slow.next;
-        fast=fast.next;
         prev=fast;
+        fast=fast.next;
     }
     //remove cycle
     prev.next=null;
